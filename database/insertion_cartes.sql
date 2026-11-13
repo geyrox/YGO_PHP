@@ -30,14 +30,18 @@ CREATE TABLE decks (
 	id INT AUTO_INCREMENT PRIMARY KEY,
 	user_id INT NOT NULL,
 	nom VARCHAR(255) NOT NULL,
-	carte varchar(255) NOT NULL,
+	FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
 CREATE TABLE cartes_deck (
 	id INT AUTO_INCREMENT PRIMARY KEY,
 	decks_id INT NOT NULL,
 	cartes_id INT NOT NULL,
-	cartes varchar(255) NOT NULL,
+	zone ENUM('main','extra','side') NOT NULL DEFAULT 'main',
+	quantite TINYINT NOT NULL DEFAULT 1 CHECK (quantite BETWEEN 1 AND 3),
+    UNIQUE (deck_id, carte_id),
+	FOREIGN KEY (deck_id) REFERENCES decks(id) ON DELETE CASCADE,
+    FOREIGN KEY (carte_id) REFERENCES cartes(id) ON DELETE CASCADE
 );
 
 
