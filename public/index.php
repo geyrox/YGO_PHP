@@ -1,3 +1,2 @@
-<?php
+<a href="ListeCartes.php">Voir les Cartes</a>
 
-echo "Mon application fonctionne.";
