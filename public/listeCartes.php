@@ -27,31 +27,33 @@ require __DIR__ . '/../includes/header.php';
 
 <br>
 <br>
-<th>Cartes</th>
-<hr>
-<?php foreach ($cartes as $carte) { ?>
 
+<hr>
+
+<table>
+    <tr>
+        <th>Nom</th><th>Type</th><th>Attribut</th><th>Détail</th>
+</tr>
+        <?php foreach ($cartes as $carte) { ?>
+<tr>
     <td>
     <h2><?= $carte['nom'] ?></h2>
     </td>
 
     <td>
-    <p>Type : <?= $carte['type'] ?></p>
+    <p><?= $carte['type'] ?></p>
     </td>
 
     <td>
-    <?php if ($carte['type'] == "Monster") { ?>
-        <p>Monstre Normal</p>
-    <?php } else { ?>
-        <p>Monstre a Effect</p>
-    <?php } ?>
+    <p><?= $carte['attribut'] ?></p>
     </td>
 
 
 
     <td><a href="detailCarte.php?id=<?= $carte['id'] ?>">Voir le détail</a></td>
-
-    <hr>
+</tr>
+    
 <?php } ?>
-
+</table>
+<hr>
 <?php require __DIR__ . '/../includes/footer.php'; ?>
