@@ -8,5 +8,5 @@
     <nav>
         <h1><?= $titrePage ?></h1>
         <a href="index.php">Accueil</a>
-        <a href="ListeCartes.php">Liste</a>
+        <a href="listeCartes.php">Liste</a>
     </nav>

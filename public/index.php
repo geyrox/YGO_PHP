@@ -1,2 +1,2 @@
-<a href="ListeCartes.php">Voir les Cartes</a>
+<a href="listeCartes.php">Voir les Cartes</a>
 
