@@ -1,27 +1,7 @@
 <?php
 $titrePage = "Liste des Cartes";
 
-$cartes = [
-    [
-        'id' => 1,
-        'nom' => 'Alien Mars',
-        'type' => "Effect Monster",
-        'attribut' => "FIRE"
-    ],
-    [
-        'id' => 2,
-        'nom' => 'Magicien des ténèbres',
-        'type' => "Monster",
-        'attribut' => "DRAK"
-    ],
-    [
-        'id' => 3,
-        'nom' => 'Alector',
-        'type' => "Monstre",
-        'attribut' => "LIGHT"
-    ]
-];
-
+require_once __DIR__ . '/../src/donnees.php';
 require __DIR__ . '/../includes/header.php';
 ?>
 
@@ -50,10 +30,12 @@ require __DIR__ . '/../includes/header.php';
 
 
 
-    <td><a href="detailCarte.php?id=<?= $carte['id'] ?>">Voir le détail</a></td>
+    <td><a href="detailCartes.php?id=<?= $carte['id'] ?>">Voir le détail</a></td>
 </tr>
     
 <?php } ?>
 </table>
 <hr>
+
+
 <?php require __DIR__ . '/../includes/footer.php'; ?>
