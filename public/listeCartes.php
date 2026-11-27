@@ -10,7 +10,7 @@ require __DIR__ . '/../includes/header.php';
 
 <hr>
 
-<table>
+<table class="tableau-cartes">
     <tr>
         <th>Nom</th><th>Type</th><th>Attribut</th><th>Détail</th>
 </tr>
